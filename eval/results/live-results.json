@@ -1,0 +1,57 @@
+{
+  "seed": 766460884,
+  "selected_scenario": "generated",
+  "ai_usage_at_injection": {
+    "calls": 2,
+    "input_tokens": 904,
+    "known_cost_rm": 0,
+    "output_tokens": 401,
+    "unpriced_calls": 0,
+    "unreported_usage": 0
+  },
+  "report": {
+    "cost": {
+      "expedite": 1875.0,
+      "holding": 2550.54,
+      "late_penalty": 0.0,
+      "obsolete": 0.0,
+      "overtime": 0.0,
+      "waste": 0.0
+    },
+    "day": 26,
+    "kpi": {
+      "idle_minutes_lost": 0,
+      "late_days": 0,
+      "on_time": 19,
+      "on_time_pct": 100.0,
+      "open_orders": 0,
+      "orders_done": 19,
+      "orders_total": 19,
+      "shortage_events": 0,
+      "shortage_units": 0
+    },
+    "scenario": "generated-766460884",
+    "total_cost": 4425.54
+  },
+  "before_runs": 30,
+  "after_runs": 25,
+  "station": "S1",
+  "breakdown_to_dashboard_ms": 84.83,
+  "rush_to_dashboard_ms": 121.16,
+  "breakdown_compute_ms": 48.2,
+  "rush_compute_ms": 39.92,
+  "checks": [
+    "24 concurrent cached reads",
+    "dashboard assets",
+    "anonymous denied",
+    "viewer cannot submit",
+    "missing approval header denied",
+    "stale revision denied",
+    "review acknowledgement required",
+    "hostile text quarantined",
+    "structured rush order retained",
+    "admin-only scenario selection",
+    "both practice scenarios restarted at day 1",
+    "all 25 days submitted via HTTP"
+  ]
+}

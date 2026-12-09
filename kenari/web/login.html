@@ -1,0 +1,24 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in | Kenari Electronics</title>
+  <link rel="stylesheet" href="/ui/dashboard.css">
+</head>
+<body>
+  <header><div><p class="brand">KENARI ELECTRONICS</p><h1>Sign in</h1></div></header>
+  <main>
+    <form class="overview sign-in" method="post" action="/login">
+      <input type="hidden" name="nonce" value="{{ nonce }}">
+      <input type="hidden" name="destination" value="{{ destination }}">
+      <label for="username">Username</label>
+      <input id="username" name="username" required autocomplete="username">
+      <label for="password">Password</label>
+      <input id="password" type="password" name="password" required autocomplete="current-password">
+      {% if failed %}<p class="risk" role="alert">Check your username and password or sign in with the role required for this page.</p>{% endif %}
+      <button type="submit">Sign in</button>
+    </form>
+  </main>
+</body>
+</html>

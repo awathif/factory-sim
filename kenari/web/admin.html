@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Administration | Kenari Electronics</title>
+  <link rel="stylesheet" href="/ui/dashboard.css">
+  <script defer src="/ui/admin.js"></script>
+  <script defer src="/ui/account.js"></script>
+</head>
+<body>
+  <header><div><p class="brand">KENARI ELECTRONICS / ADMIN</p><h1>Administration</h1></div>
+    <div class="account"><a href="/">Planning desk</a><button id="logout" type="button">Sign out of Kenari</button>
+      <span id="account-status" role="status"></span></div>
+  </header>
+  <main>
+    <section class="overview">
+      <h2>Practice scenario</h2><p id="active" role="status">Loading active scenario…</p>
+      <label for="scenario">Scenario</label>
+      <select id="scenario"><option value="practice1">Practice 1</option><option value="practice2">Practice 2</option></select>
+      <label><input id="confirm" type="checkbox"> Restart at day 1 and discard the active simulator plan and progress.</label>
+      <button id="switch" disabled>Start scenario</button><p id="result" role="status"></p>
+    </section>
+    <section>
+      <h2>AI usage and cost</h2>
+      <p id="model"></p>
+      <p>Costs use configured RM per million tokens. Unknown usage and unpriced calls are counted separately.</p>
+      <a href="/api/admin/usage">Open usage ledger as JSON</a> <button id="refresh">Refresh usage</button>
+      <div id="totals"></div>
+      <h3>Active run by working day</h3><div id="days"></div>
+      <h3>Run history</h3><div id="history"></div>
+      <h3>Attempts across runs</h3><div id="attempts"></div>
+    </section>
+  </main>
+</body>
+</html>

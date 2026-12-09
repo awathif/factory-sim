@@ -1,0 +1,124 @@
+[
+  {
+    "planner": {
+      "scenario": "practice1",
+      "day": 26,
+      "total_cost": 50711.92,
+      "cost": {
+        "late_penalty": 15750.0,
+        "overtime": 507.0,
+        "expedite": 32296.0,
+        "holding": 2158.92,
+        "waste": 0.0,
+        "obsolete": 0
+      },
+      "kpi": {
+        "orders_total": 64,
+        "orders_done": 64,
+        "on_time": 42,
+        "late_days": 40,
+        "shortage_events": 0,
+        "shortage_units": 0,
+        "idle_minutes_lost": 0,
+        "on_time_pct": 65.6,
+        "open_orders": 0
+      }
+    },
+    "baseline": {
+      "scenario": "practice1",
+      "day": 26,
+      "total_cost": 60669.2,
+      "cost": {
+        "late_penalty": 59050.0,
+        "overtime": 0.0,
+        "expedite": 0.0,
+        "holding": 1619.2,
+        "waste": 0.0,
+        "obsolete": 0
+      },
+      "kpi": {
+        "orders_total": 64,
+        "orders_done": 41,
+        "on_time": 21,
+        "late_days": 81,
+        "shortage_events": 18,
+        "shortage_units": 2711,
+        "idle_minutes_lost": 0,
+        "on_time_pct": 32.8,
+        "open_orders": 23
+      }
+    },
+    "latency_ms": {
+      "median": 31.52,
+      "p95": 46.35,
+      "max": 48.88
+    },
+    "parsed": 14,
+    "messages": 14,
+    "errors": [],
+    "clipped_requests": 10,
+    "material_days_short": 109,
+    "injected": []
+  },
+  {
+    "planner": {
+      "scenario": "practice2",
+      "day": 26,
+      "total_cost": 34736.96,
+      "cost": {
+        "late_penalty": 800.0,
+        "overtime": 0.0,
+        "expedite": 32520.0,
+        "holding": 1416.96,
+        "waste": 0.0,
+        "obsolete": 0
+      },
+      "kpi": {
+        "orders_total": 62,
+        "orders_done": 59,
+        "on_time": 57,
+        "late_days": 3,
+        "shortage_events": 0,
+        "shortage_units": 0,
+        "idle_minutes_lost": 0,
+        "on_time_pct": 91.9,
+        "open_orders": 3
+      }
+    },
+    "baseline": {
+      "scenario": "practice2",
+      "day": 26,
+      "total_cost": 63309.82,
+      "cost": {
+        "late_penalty": 62250.0,
+        "overtime": 0.0,
+        "expedite": 0.0,
+        "holding": 1059.82,
+        "waste": 0.0,
+        "obsolete": 0
+      },
+      "kpi": {
+        "orders_total": 62,
+        "orders_done": 48,
+        "on_time": 38,
+        "late_days": 37,
+        "shortage_events": 2,
+        "shortage_units": 153,
+        "idle_minutes_lost": 0,
+        "on_time_pct": 61.3,
+        "open_orders": 14
+      }
+    },
+    "latency_ms": {
+      "median": 25.7,
+      "p95": 38.43,
+      "max": 43.02
+    },
+    "parsed": 19,
+    "messages": 19,
+    "errors": [],
+    "clipped_requests": 7,
+    "material_days_short": 143,
+    "injected": []
+  }
+]

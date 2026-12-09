@@ -1,0 +1,51 @@
+{
+  "seed": 3930582952,
+  "selected_scenario": "generated",
+  "ai_usage_at_injection": null,
+  "report": {
+    "cost": {
+      "expedite": 3625.0,
+      "holding": 2380.48,
+      "late_penalty": 0.0,
+      "obsolete": 0.0,
+      "overtime": 0.0,
+      "waste": 0.0
+    },
+    "day": 26,
+    "kpi": {
+      "idle_minutes_lost": 0,
+      "late_days": 0,
+      "on_time": 19,
+      "on_time_pct": 100.0,
+      "open_orders": 0,
+      "orders_done": 19,
+      "orders_total": 19,
+      "shortage_events": 0,
+      "shortage_units": 0
+    },
+    "scenario": "generated-3930582952",
+    "total_cost": 6005.48
+  },
+  "before_runs": 20,
+  "after_runs": 16,
+  "station": "S2",
+  "breakdown_to_dashboard_ms": 132.9,
+  "rush_to_dashboard_ms": 97.39,
+  "breakdown_compute_ms": 46.85,
+  "rush_compute_ms": 30.71,
+  "checks": [
+    "24 concurrent cached reads",
+    "dashboard assets",
+    "anonymous denied",
+    "viewer cannot submit",
+    "missing approval header denied",
+    "stale revision denied",
+    "item approvals and hold enforced",
+    "viewer and stale review denied",
+    "hostile text quarantined",
+    "structured rush order retained",
+    "admin-only scenario selection",
+    "both practice scenarios restarted at day 1",
+    "all 25 days submitted via HTTP"
+  ]
+}

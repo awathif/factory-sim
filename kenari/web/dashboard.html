@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planning desk | Kenari Electronics</title>
+  <link rel="stylesheet" href="/ui/dashboard.css">
+  <script defer src="/ui/dashboard.js"></script>
+  <script defer src="/ui/account.js"></script>
+</head>
+<body>
+  <header>
+    <div><p class="brand">KENARI ELECTRONICS / PLANNING DESK</p><h1 id="view-title">Production</h1></div>
+    <div class="account"><p id="status" role="status">Connecting...</p>
+      <span id="role"></span><button id="logout" type="button">Sign out of Kenari</button>
+      <span id="account-status" role="status"></span></div>
+  </header>
+  <main>
+    <section class="overview" aria-label="Plan summary"><div id="metrics"></div><p id="plan-origin"></p><p id="explanation"></p></section>
+    <div class="desk-layout">
+      <div class="desk-workspace">
+        <nav aria-label="Planning views">
+          <button data-tab="production" aria-current="page" aria-pressed="true">Production</button>
+          <button data-tab="materials">Materials</button>
+          <button data-tab="machines">Machines</button>
+          <button data-tab="changes">Changes &amp; why</button>
+          <a href="#review-panel">Review &amp; release</a>
+          <a id="admin-link" href="/admin" hidden>Administration</a>
+        </nav>
+        <div class="controls">
+          <label for="filter">Filter this view</label><input id="filter" type="search">
+          <label for="day">Preview dispatch and capacity</label><select id="day"></select>
+        </div>
+        <section id="output" aria-label="Selected planning view"></section>
+      </div>
+      <aside id="review-panel" class="overview review-panel" aria-labelledby="review-heading">
+        <h2 id="review-heading">Review &amp; release</h2>
+        <p id="review-status" role="status">Waiting for a validated draft...</p>
+        <section id="ai-explanation" hidden aria-labelledby="ai-heading">
+          <h3 id="ai-heading">AI-generated suggestions</h3>
+          <p id="ai-summary" aria-live="polite"></p>
+          <div id="ai-recommendations"></div>
+          <details id="ai-evidence" hidden><summary>Facts supporting these suggestions</summary><ul id="ai-sources"></ul></details>
+        </section>
+        <section id="required-reviews" hidden aria-labelledby="required-heading">
+          <h3 id="required-heading">Required decisions</h3>
+          <div id="review-items"></div>
+        </section>
+        <section id="approval" hidden>
+          <p id="release-note"></p>
+          <button id="release" type="button">Submit today's plan</button>
+          <p id="result" role="status"></p>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

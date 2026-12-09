@@ -1,0 +1,15 @@
+__pycache__/
+.demo-deps/
+.venv/
+.kenari-state.*
+.demo-wheels/
+.demo-runtime/
+.kenari-demo-*/
+kenari-p_ggqpb_/
+.kenari-usage.sqlite3*
+.env
+.env.*
+!.env.example
+# Runtime records are local. Keep the directory guide in source control.
+/logs/*
+!/logs/README.md
